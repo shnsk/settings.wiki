@@ -1,0 +1,1 @@
+- https://novlog.me/android/g8142-always-4k/
